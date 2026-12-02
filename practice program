@@ -1,4 +1,4 @@
-//Progressive Float Execution
+//1.Progressive Float Execution
 import struct
 num = float(input())
 num = struct.unpack('f',struct.pack('f',num))[0]
@@ -8,7 +8,7 @@ print(f"{num:.3f}")
 print(f"{num:.2f}")
 print(f"{num:.1f}")
 print(f"{num:.0f}")
-//Input and Output Practice
+//2.Input and Output Practice
 a=int(input())
 b=float(input())
 c=input()
@@ -19,7 +19,7 @@ print(b)
 print(c)
 print(d)
 print(e)
-//Problem: Sum, Difference, Product, Division and Modulo.
+//3.Problem: Sum, Difference, Product, Division and Modulo.
 a, b = map(int, input().split())
 print(a + b)
 print(a - b)
@@ -29,15 +29,88 @@ if (a < 0) != (b < 0):
     q = -q
 print(q)
 print(a - q * b)
-//Update Counter
+//4.Update Counter
 counter = int(input())
 counter += 5
 counter *= 2
 counter -= 3
 print(counter)
-//Character Digit to Integer
+//5.Character Digit to Integer
 digit=input()
 print(int(digit))
-//Personalized Greeting
+//6.Personalized Greeting
 name = input()
 print("Hi", name + ", welcome to the programming class!")
+//7.Greatest Among Three Numbers
+a=int(input())
+b=int(input())
+c=int(input())
+
+if a>b and a>c:
+  print(a)
+elif b>c:
+  print(b)
+else:
+  print(c)
+//8.Character Digit to Integer
+digit=input()
+print(int(digit))
+//9.Personalized Greeting
+name = input()
+print(f"Hi {name} , welcome to the programming class!")
+//10.Calculate Total and Average Marks
+name = input()
+m1 = int(input())
+m2 = int(input())
+m3 = int(input())
+m4 = int(input())
+m5 = int(input())
+
+total = m1 + m2 + m3 + m4 + m5
+average = total / 5
+
+print("Student Name:", name)
+print("Total Marks:", total)
+print("Average Marks:", format(average, ".2f"))
+//11.Shape Area Calculation
+a = int(input())
+l = int(input())
+b = int(input())
+r = int(input())
+B = int(input())
+h = int(input())
+
+square = a * a
+rectangle = l * b
+circle = 3.14 * r * r
+triangle = 0.5 * B * h
+
+print("Area of Square=", square, sep=" ")
+print("Area of Rectangle=", rectangle, sep=" ")
+print("Area of Circle=", format(circle, ".2f"), sep=" ")
+print("Area of Triangle=", int(triangle) if triangle.is_integer() else triangle, sep="")
+//12.Shape Perimeter Calculation Program
+a = int(input())
+l = int(input())
+w = int(input())
+r = int(input())
+s1 = int(input())
+s2 = int(input())
+base = int(input())
+
+square = 4 * a
+rectangle = 2 * (l + w)
+circle = 2 * 3.14 * r
+triangle = s1 + s2 + base
+
+print(square)
+print(rectangle)
+print(format(circle, ".2f"))
+print(triangle)
+//13.Handling Mixed Inputs
+num = int(input())
+sentence = input()
+
+print(num)
+print(sentence)
+
