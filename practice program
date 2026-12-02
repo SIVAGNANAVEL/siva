@@ -1,0 +1,43 @@
+//Progressive Float Execution
+import struct
+num = float(input())
+num = struct.unpack('f',struct.pack('f',num))[0]
+print(f"{num:.5f}")
+print(f"{num:.4f}")
+print(f"{num:.3f}")
+print(f"{num:.2f}")
+print(f"{num:.1f}")
+print(f"{num:.0f}")
+//Input and Output Practice
+a=int(input())
+b=float(input())
+c=input()
+d=int(input())
+e=float(input())
+print(a)
+print(b)
+print(c)
+print(d)
+print(e)
+//Problem: Sum, Difference, Product, Division and Modulo.
+a, b = map(int, input().split())
+print(a + b)
+print(a - b)
+print(a * b)
+q = abs(a) // abs(b)
+if (a < 0) != (b < 0):
+    q = -q
+print(q)
+print(a - q * b)
+//Update Counter
+counter = int(input())
+counter += 5
+counter *= 2
+counter -= 3
+print(counter)
+//Character Digit to Integer
+digit=input()
+print(int(digit))
+//Personalized Greeting
+name = input()
+print("Hi", name + ", welcome to the programming class!")
